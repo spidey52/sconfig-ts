@@ -1,10 +1,4 @@
-// cache 
-export { MemoryConfigCache } from './cache/memory';
-export { CacheStoreWrapper } from './cache/wrapper';
+export type { ConfigCache, ConfigEntry, ConfigStore } from "./config/types";
 
-// stores 
-export { FileStore } from './stores/file';
+export { ConfigClient } from "./client/client";
 
-
-// types
-export type { ConfigCache, ConfigEntry, ConfigStore } from './config/types';

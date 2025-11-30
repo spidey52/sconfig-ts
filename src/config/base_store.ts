@@ -16,6 +16,14 @@ export class BaseStore {
 		this.watcher.watchAll(callback);
 	}
 
+	watchPrefix(prefix: string, callback: (entry: ConfigEntry) => void) {
+		this.watcher.watchPrefix(prefix, callback);
+	}
+
+	watchMany(keys: string[], callback: (entry: ConfigEntry) => void) {
+		this.watcher.watchMany(keys, callback);
+	}
+
 	protected triggerWatchers(entry: ConfigEntry | null) {
 		this.watcher.trigger(entry);
 	}

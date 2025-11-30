@@ -1,9 +1,8 @@
 // src/stores/fileStore.ts
 import { promises as fs } from "fs";
 import path from "path";
-import { BaseStore } from "src/config/base_store";
-import { ConfigEntry, ConfigStore } from "src/config/types";
-
+import { BaseStore } from "../config/base_store";
+import { ConfigEntry, ConfigStore } from "../config/types";
 export class FileStore extends BaseStore implements ConfigStore {
   private filePath: string;
   private data: Record<string, ConfigEntry> = {};
