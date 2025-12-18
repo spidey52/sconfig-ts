@@ -1,0 +1,8 @@
+{
+	"editor.insertSpaces": false,
+	"editor.tabSize": 2,
+	"editor.detectIndentation": false,
+	// Prettier Settings
+	"prettier.useTabs": true,
+	"prettier.tabWidth": 2
+}
